@@ -14,10 +14,14 @@ class Service :public ISprint0Task2V0
 	virtual int Add(int a, int b) override
 	{
 		return a + b; //решение
-	}
-
+	};
+};
+class ServiceV1 :public ISprint0Task2V1
+{
 
 	// Inherited via ISprint0Task2V1
-
-	//virtual
+	virtual int Summ(float a, int b, int c) override
+	{
+		return a + b + c; //решение
+	};
 };

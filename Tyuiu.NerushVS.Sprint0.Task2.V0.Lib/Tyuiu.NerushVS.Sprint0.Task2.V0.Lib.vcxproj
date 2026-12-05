@@ -171,6 +171,9 @@
     <ProjectReference Include="..\Tyuiu.NerushVS.Sprint0.Task2.V0.Test\Tyuiu.NerushVS.Sprint0.Task2.V0.Test.vcxproj">
       <Project>{d7f2a426-2fc1-461d-9b10-de24c6ac1ae0}</Project>
     </ProjectReference>
+    <ProjectReference Include="..\Tyuiu.NerushVS.Sprint0.Task2.V1.Test\Tyuiu.NerushVS.Sprint0.Task2.V1.Test.vcxproj">
+      <Project>{e8c921dd-b31d-4b44-ae16-72f3548effc8}</Project>
+    </ProjectReference>
   </ItemGroup>
   <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
   <ImportGroup Label="ExtensionTargets">

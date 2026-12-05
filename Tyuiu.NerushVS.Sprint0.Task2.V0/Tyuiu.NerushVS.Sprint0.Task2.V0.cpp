@@ -7,8 +7,20 @@
 int main()
 {
     ISprint0Task2V0* service = new Service();
-    std::cout << "NerushVS\n";
-    std::cout << "Result 8+12=" << service->Add(8, 12);
+    std::cout << "Nerush\a\t"<<"Vladimir\t"<<"Semenovich\n";
+    std::cout << std::endl;
+    std::cout << "Task2.V0\n";
+    std::cout << "Result 5+14=" << service->Add(5, 14);
+
+    std::cout << std::endl;
+    std::cout << std::endl;
+
+    ISprint0Task2V1* serviceV1 = new ServiceV1();
+    std::cout << "Task2.V1\n";
+    std::cout << "Result 5,2+14+6= " << serviceV1->Summ(5.2, 14, 6);
+    std::cout << std::endl;
+
+
 }
 
 // Run program: Ctrl + F5 or Debug > Start Without Debugging menu
