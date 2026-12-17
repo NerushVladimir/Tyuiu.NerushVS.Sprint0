@@ -15,15 +15,16 @@ namespace UnitTest6
             // Init
             ISprint0Task6* service = new ServiceTask6();
 
-            int a = 2; // x
-            int b = 10; // y
+            int x = 7;
+            int y = 3;
             int result;
 
             // Run
-            result = service->Zuul(a, b);
+            result = service->Zuul(x, y);
 
             // Valid
-            Assert::AreEqual(8, result);
+            // (5 * 7) / (7 + 3) = 35 / 10 = 3.5 -> int = 3
+            Assert::AreEqual(3, result);
 		}
 	};
 }

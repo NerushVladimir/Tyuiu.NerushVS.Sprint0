@@ -11,26 +11,20 @@ int main()
 
     std::cout << "Nerush\a\t" << "Vladimir\t" << "Semenovich\n";
     std::cout << std::endl;
-    std::cout << "Task6.V0\n";
-    std::cout << "Вычисление выражения: x*y/(5+x)+6\n\n";
+    std::cout << "Task6.V0 (Вариант 4)\n";
+    std::cout << "Вычисление выражения: (5*x)/(7+y)\n\n";
 
     ISprint0Task6* service = new ServiceTask6();
 
-    int a, b;
-
+    int x, y;
     std::cout << "Введите x: ";
-    std::cin >> a;
-
+    std::cin >> x;
     std::cout << "Введите y: ";
-    std::cin >> b;
+    std::cin >> y;
 
-    // Вызов метода
-    std::cout << "Результат: " << service->Zuul(a, b) << std::endl;
-
-    std::cout << std::endl;
+    std::cout << "Результат: " << service->Zuul(x, y) << std::endl;
 
     delete service;
-
     return 0;
 }
 

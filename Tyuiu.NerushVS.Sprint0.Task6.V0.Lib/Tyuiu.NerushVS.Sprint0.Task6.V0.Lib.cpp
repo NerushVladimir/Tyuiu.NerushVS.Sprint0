@@ -9,9 +9,9 @@
 class ServiceTask6 : public ISprint0Task6
 {
 public:
-	// Метод Zuul (Вариант 2)
-	virtual int Zuul(int a, int b) override
-	{
-		return (int)((a * b) / (5.0 + a) + 6);
-	}
+    int Zuul(int a, int b) override
+    {
+        // Вариант 4: (5*x)/(7+y)
+        return (int)((5.0 * a) / (7.0 + b));
+    }
 };
