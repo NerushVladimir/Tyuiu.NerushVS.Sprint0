@@ -12,20 +12,20 @@ namespace UnitTest5
 		
 		TEST_METHOD(TestMethod1)
 		{
-			// Init
-			ISprint0Task5* service = new ServiceTask5();
+            // Init
+            ISprint0Task5* service = new ServiceTask5();
 
-			// Данные из задания Вариант 1
-			float a = 9.0f;
-			float b = 7.5f;
-			float c = 5.0f;
-			int result;
+            float distance = 67.0f;
+            float consumption = 8.5f;
+            float price = 6.5f;
+            int result;
 
-			// run
-			result = service->Zadacha(a, b, c);
+            // Run
+            result = service->Zadacha(distance, consumption, price);
 
-			// Valid
-			Assert::AreEqual(337, result);
+            // Valid
+            // 2 * 67 * (8.5 / 100) * 6.5 = 74.035 -> int = 74
+            Assert::AreEqual(74, result);
 		}
 	};
 }

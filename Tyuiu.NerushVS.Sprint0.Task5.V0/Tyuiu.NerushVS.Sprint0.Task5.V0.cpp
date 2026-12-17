@@ -9,28 +9,29 @@ int main()
 
     std::cout << "Nerush\a\t" << "Vladimir\t" << "Semenovich\n";
     std::cout << std::endl;
-    std::cout << "Task5.V0\n";
-    std::cout << "Вычисление объема параллелепипеда\n\n";
+    std::cout << "Task5.V0 (Вариант 4)\n";
+    std::cout << "Стоимость поездки на дачу (туда и обратно)\n\n";
 
     ISprint0Task5* service = new ServiceTask5();
 
-    float a, b, c;
+    float distance, consumption, price;
+    std::cout << "Расстояние до дачи (км) -> ";
+    std::cin >> distance;
+    std::cout << "Расход бензина (л на 100 км) -> ";
+    std::cin >> consumption;
+    std::cout << "Цена литра бензина (руб.) -> ";
+    std::cin >> price;
 
-    std::cout << "Длина (см) -> ";
-    std::cin >> a;
+    // Результат через метод (int)
+    int intResult = service->Zadacha(distance, consumption, price);
 
-    std::cout << "Ширина (см) -> ";
-    std::cin >> b;
+    // Точный результат (float)
+    float exactResult = (2.0f * distance) * (consumption / 100.0f) * price;
 
-    std::cout << "Высота (см) -> ";
-    std::cin >> c;
+    std::cout << "\nСтоимость поездки (округленно): " << intResult << " руб." << std::endl;
+    std::cout << "Стоимость поездки (точно): " << exactResult << " руб." << std::endl;
 
-    std::cout << "Объем: " << service->Zadacha(a, b, c) << " см.куб." << std::endl;
-
-    std::cout << std::endl;
-    
     delete service;
-
     return 0;
 }
 

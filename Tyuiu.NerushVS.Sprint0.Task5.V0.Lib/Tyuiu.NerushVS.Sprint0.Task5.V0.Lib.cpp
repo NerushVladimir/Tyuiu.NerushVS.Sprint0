@@ -9,8 +9,13 @@
 class ServiceTask5 : public ISprint0Task5
 {
 public:
-	virtual int Zadacha(float a, float b, float c) override
-	{
-		return (int)(a * b * c);
-	}
+    int Zadacha(float a, float b, float c) override
+    {
+        // a = расстояние до дачи (км)
+        // b = расход бензина (л/100 км)
+        // c = цена литра бензина (руб)
+        // Поездка туда и обратно: умножаем расстояние на 2
+        float cost = (2.0f * a) * (b / 100.0f) * c;
+        return (int)cost; // Приводим к int, так как метод возвращает int
+    }
 };
