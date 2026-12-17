@@ -6,12 +6,14 @@
 #include "../Tyuiu.Cours1/Tyuiu.Cours1.cpp"
 
 // TODO: This is an example of a library function
-class Service1 : public ISprint0Task4
+class ServiceTask4 : public ISprint0Task4
 {
 public:
-    // Реализация метода Calculate
+    // Метод Calculate по условию возвращает int
     int Calculate(int a, int b, int c) override
     {
-        return (a * b) - c;
+        // Вариант 4: 2*3 + 7*4
+        // Вычисляем константное выражение и возвращаем результат
+        return (2 * 3) + (7 * 4); // Результат = 34
     }
 };

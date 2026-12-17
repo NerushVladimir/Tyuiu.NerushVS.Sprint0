@@ -6,23 +6,21 @@
 
 int main()
 {
-    ISprint0Task4* date = new Service1();
-    std::cout << "NerushVS\n";
-    std::cout << "Task 4: Calculate expression\n";
+    setlocale(LC_ALL, "Russian");
 
-    // Демонстрационные значения
-    int a = 10;
-    int b = 2;
-    int c = 5;
-
-    std::cout << "a = " << a << ", b = " << b << ", c = " << c << "\n";
-
-    // Вызов метода
-    int result = date->Calculate(a, b, c);
-
-    std::cout << "Result = " << result << "\n";
+    std::cout << "Nerush\a\t" << "Vladimir\t" << "Semenovich\n";
     std::cout << std::endl;
+    std::cout << "Task4.V0 (Вариант 4)\n";
+    std::cout << "Вычисление выражения: 2*3 + 7*4\n\n";
 
+    ISprint0Task4* service = new ServiceTask4();
+
+    // Так как выражение константное, передаем любые значения
+    int result = service->Calculate(0, 0, 0);
+
+    std::cout << "Результат: " << result << std::endl;
+
+    delete service;
     return 0;
 }
 

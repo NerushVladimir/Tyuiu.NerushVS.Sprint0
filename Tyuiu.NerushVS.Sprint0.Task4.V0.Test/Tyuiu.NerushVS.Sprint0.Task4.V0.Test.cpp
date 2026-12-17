@@ -13,21 +13,20 @@ namespace UnitTest4
 		TEST_METHOD(TestMethod1)
 		{
             // Init
-            ISprint0Task4* date = new Service1();
+            ISprint0Task4* service = new ServiceTask4();
 
-            int a = 5;
-            int b = 4;
+            // Значения a, b, c не важны для этой формулы, но нужны для сигнатуры
+            int a = 1;
+            int b = 2;
             int c = 3;
-
-            // Ожидаемый результат: (5 * 4) - 3 = 17
-            int expected = 17;
-            int actual;
+            int result;
 
             // Run
-            actual = date->Calculate(a, b, c);
+            result = service->Calculate(a, b, c);
 
             // Valid
-            Assert::AreEqual(expected, actual);
+            // 2*3 + 7*4 = 6 + 28 = 34
+            Assert::AreEqual(34, result);
 		}
 	};
 }
